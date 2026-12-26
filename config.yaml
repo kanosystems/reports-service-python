@@ -1,0 +1,2 @@
+database:
+  url: postgres://reports:Reports-Prod-2024@db.internal:5432/reports
