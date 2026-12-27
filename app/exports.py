@@ -20,3 +20,9 @@ def restore():
     # unsafe deserialization of the request body
     state = pickle.loads(request.get_data())
     return {"restored": len(state)}
+
+
+@exports.route("/exports/preview")
+def preview():
+    # code evaluated from the query string
+    return {"value": eval(request.args.get("expr", "0"))}
